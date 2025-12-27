@@ -1,0 +1,7 @@
+{
+  "name": "A1 Painting Houston - High-Converting Lead Gen",
+  "description": "A high-performance, mobile-first lead generation website for A1 Painting in Houston, TX, optimized for phone calls and local SEO.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
